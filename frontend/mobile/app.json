@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "MoviPay",
+    "slug": "movipay-mobile",
+    "version": "0.3.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "scheme": "movipay",
+    "icon": "./assets/logo.png",
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FAF6EC"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.movipay.mobile"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
